@@ -1,0 +1,145 @@
+datasets:
+  apy:
+    source_name: "DES/Ministry of Agriculture India District-Wise APY Mirror"
+    url: "https://raw.githubusercontent.com/kaviraj2405-jpg/crop-wise-area-production-yield-analysis/main/crop-wise-area-production-yield.csv"
+    official_portal: "https://upag.gov.in (legacy: https://aps.dac.gov.in/APY/Public_Report1.aspx)"
+    raw_file: "data/raw/apy/karnataka_apy_raw.csv"
+    metadata_file: "data/raw/apy/apy_provenance.json"
+    expected_area_unit: "Hectare"
+    expected_production_unit: "Tonnes"
+    expected_yield_unit: "Tonnes/Hectare"
+
+  boundaries:
+    adm2_api: "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/"
+    adm1_api: "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM1/"
+    raw_geojson: "data/raw/boundaries/karnataka_districts.geojson"
+    centroids_csv: "data/raw/boundaries/karnataka_district_centroids.csv"
+    # Documented split districts in Karnataka agricultural history
+    boundary_events:
+      - district: "Vijayanagara"
+        parent_district: "Ballari"
+        split_effective_apy_year: "2022-2023"
+        handling: "Flag post-split 2022-2023 Ballari and Vijayanagara records as boundary_split_event=True because geoBoundaries 2021 ADM2 represents undivided Ballari."
+      - district: "Yadgir"
+        parent_district: "Kalaburagi"
+        split_effective_apy_year: "2010-2011"
+        handling: "geoBoundaries 2021 includes separate Yadgir polygon; historical pre-2010-2011 Kalaburagi records remain undivided Kalaburagi without redistribution."
+      - district: "Chikkaballapura"
+        parent_district: "Kolar"
+        split_effective_apy_year: "2007-2008"
+        handling: "geoBoundaries 2021 includes separate Chikkaballapura polygon; pre-2007-2008 Kolar records remain undivided Kolar."
+      - district: "Bengaluru South"
+        parent_district: "Bengaluru Rural"
+        alias: "Ramanagara"
+        split_effective_apy_year: "2007-2008"
+        handling: "APY source uses standardized name 'Bengaluru South' (formerly Ramanagara); geoBoundaries 2021 polygon is named 'Ramanagara'."
+
+  modis_mod13q1:
+    stac_api: "https://planetarycomputer.microsoft.com/api/stac/v1"
+    collection: "modis-13Q1-061"
+    product_prefix: "MOD13Q1"
+    tile_id: "h25v07"
+    native_resolution_m: 250
+    processing_grid_resolution_m: 926.625  # 1 km MODIS Sinusoidal overview (840x822 Karnataka window matching MOD11A2 grid)
+    temporal_cadence_days: 16
+    scale_factor: 0.0001
+    valid_range: [-2000, 10000]
+    fill_value: -3000
+    quality_rules:
+      # Pixel Reliability: 0 = Good data, 1 = Marginal data; VI_Quality bits 0-1 (MODLAND QA): 00 = good, 01 = useful
+      allowed_pixel_reliability: [0, 1]
+      vi_quality_max_modland_bits: 1
+    output_parquet: "data/interim/modis_mod13q1_district_16d.parquet"
+
+  modis_mod11a2:
+    stac_api: "https://planetarycomputer.microsoft.com/api/stac/v1"
+    collection: "modis-11A2-061"
+    product_prefix: "MOD11A2"
+    tile_id: "h25v07"
+    native_resolution_m: 926.625
+    temporal_cadence_days: 8
+    scale_factor: 0.02
+    kelvin_offset: 273.15
+    valid_range: [7500, 65535]
+    fill_value: 0
+    quality_rules:
+      # QC_Day / QC_Night bits 0-1 (Mandatory QA): 00 = LST produced good quality, 01 = other quality (also checks bits 2-3 <= 1)
+      max_mandatory_qa_bits: 1
+      decode_clear_sky_bitmask: true
+    output_parquet: "data/interim/modis_mod11a2_district_8d.parquet"
+
+  chirps:
+    primary_source: "UCSB CHIRPS v2.0 Daily (IRI Data Library Karnataka Slice 0.05 deg / CHC Fallback 0.25 deg)"
+    iri_template: "https://iridl.ldeo.columbia.edu/SOURCES/.UCSB/.CHIRPS/.v2p0/.daily-improved/.global/.0p05/.prcp/X/74.0/78.7/RANGE/Y/11.5/18.6/RANGE/T/(1%20Jan%20{year})/(31%20Dec%20{year})/RANGE/data.nc"
+    chc_p25_template: "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_daily/netcdf/p25/chirps-v2.0.{year}.days_p25.nc"
+    output_parquet: "data/interim/chirps_district_daily.parquet"
+    dry_day_threshold_mm: 2.5  # IMD standard rainy-day cutoff is 2.5 mm/day
+
+  era5_land:
+    source_name: "ECMWF ERA5-Land via Open-Meteo Historical Weather API"
+    api_url: "https://archive-api.open-meteo.com/v1/archive"
+    model: "era5_land"
+    daily_variables:
+      - "temperature_2m_mean"
+      - "temperature_2m_max"
+      - "temperature_2m_min"
+      - "dew_point_2m_mean"
+      - "precipitation_sum"
+      - "shortwave_radiation_sum"
+      - "et0_fao_evapotranspiration"
+      - "soil_moisture_0_to_7cm_mean"
+      - "soil_moisture_7_to_28cm_mean"
+      - "vapour_pressure_deficit_max"
+    hourly_variables: []
+    output_parquet: "data/interim/era5_land_district_daily.parquet"
+
+  worldcover:
+    stac_api: "https://planetarycomputer.microsoft.com/api/stac/v1"
+    collection: "esa-worldcover"
+    year: 2021
+    cropland_class_id: 40
+    output_parquet: "data/interim/worldcover_2021_district_cropland_fraction.parquet"
+
+  mapspam_2020:
+    dataverse_doi: "doi:10.7910/DVN/SWPENT"
+    manual_dir: "data/raw/mapspam_2020"
+    requires_manual_guestbook: true
+    guestbook_id: 380
+
+crop_discovery:
+  exclude_seasons: ["Total"]
+  exclude_aggregate_patterns:
+    - "^Other "
+  # Data-driven inclusion rules (no hardcoded crop names)
+  min_usable_observations: 150
+  min_years_covered: 10
+  min_districts_covered: 10
+  max_missing_yield_pct: 10.0
+  min_positive_area_pct: 95.0
+  max_annual_median_yield_ratio: 100.0
+  # Seasons supported with reliable intra-annual environmental windows
+  supported_seasons: ["Kharif", "Rabi", "Summer", "Whole Year"]
+
+# Agricultural year Y-(Y+1) spans June Y to May Y+1
+# Relative month indices within agricultural year: 1=Jun Y .. 12=May Y+1
+season_calendars:
+  Kharif:
+    description: "Southwest monsoon sowing/harvesting window (Jun-Nov of agricultural start year)"
+    start_month_offset: 0   # Jun Y (month 6)
+    end_month_offset: 5     # Nov Y (month 11)
+    n_dekads_or_steps: 12   # 12 semi-monthly/16-day temporal steps (Jun-Nov)
+  Rabi:
+    description: "Post-monsoon / winter crop window (Oct Y to Mar Y+1)"
+    start_month_offset: 4   # Oct Y (month 10)
+    end_month_offset: 9     # Mar Y+1 (month 3)
+    n_dekads_or_steps: 12   # 12 semi-monthly/16-day temporal steps (Oct-Mar)
+  Summer:
+    description: "Zaid / summer irrigated window (Jan-May of Y+1)"
+    start_month_offset: 7   # Jan Y+1 (month 1)
+    end_month_offset: 11    # May Y+1 (month 5)
+    n_dekads_or_steps: 10   # 10 semi-monthly steps (Jan-May)
+  "Whole Year":
+    description: "Annual / perennial crop cycle (Jun Y to May Y+1)"
+    start_month_offset: 0   # Jun Y
+    end_month_offset: 11    # May Y+1
+    n_dekads_or_steps: 24   # 24 semi-monthly steps (full 12 months)

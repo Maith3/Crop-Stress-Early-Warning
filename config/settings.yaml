@@ -1,0 +1,35 @@
+project:
+  name: "Karnataka Multi-Crop Stress and Historical Yield Variability Analysis"
+  study_region: "Karnataka, India"
+  state_name: "Karnataka"
+  state_code: "29"
+  random_seed: 42
+
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  external_dir: "data/external"
+  models_dir: "models"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+  tables_dir: "reports/tables"
+  crop_inventory_dir: "reports/crop_inventory"
+  model_eval_dir: "reports/model_evaluation"
+
+study_bbox_epsg4326:
+  min_lon: 74.0
+  min_lat: 11.5
+  max_lon: 78.7
+  max_lat: 18.6
+
+temporal_scope:
+  apy_start_year: 1997
+  apy_end_year: 2022
+  # MODIS MOD13Q1 starts Feb 2000; MOD11A2 starts Mar 2000 -> first complete Kharif/Rabi agricultural year is 2000-2001
+  multimodal_start_year: 2000
+  multimodal_end_year: 2022
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"

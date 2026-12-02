@@ -1,0 +1,103 @@
+task:
+  target_column: "yield_t_ha"
+  auxiliary_target: "within_crop_yield_zscore"
+  log_transform_target: true
+  min_crop_samples_for_dl: 150
+
+splitting:
+  strategy: "temporal_block"
+  train_end_start_year: 2016        # 2000-2001 .. 2016-2017 (17 years)
+  val_start_years: [2017, 2018, 2019]   # 2017-2018 .. 2019-2020 (3 years)
+  test_start_years: [2020, 2021, 2022]  # 2020-2021 .. 2022-2023 (3 years)
+  exclude_boundary_split_from_spatial_eval: true
+
+spatial_patches:
+  patch_size: 48   # 48 x 48 pixels (~89 km x 89 km at ~1.85 km MODIS overview resolution)
+  spatial_channels:
+    - "ndvi_mean"
+    - "evi_mean"
+    - "ndvi_anomaly"
+    - "lst_day_c"
+    - "lst_night_c"
+    - "lst_day_anomaly_c"
+    - "worldcover_cropland_frac"
+    - "district_mask"
+
+context_features:
+  numeric_features:
+    - "worldcover_cropland_frac"
+    - "district_lat"
+    - "district_lon"
+    - "season_rainfall_total_mm"
+    - "season_rain_anomaly_pct"
+    - "season_dry_days_count"
+    - "season_rain_cv"
+    - "season_temp_mean_c"
+    - "season_temp_max_c"
+    - "season_temp_min_c"
+    - "season_dewpoint_mean_c"
+    - "season_vpd_mean_kpa"
+    - "season_vpd_max_kpa"
+    - "season_sm_top_mean"
+    - "season_sm_root_mean"
+    - "season_sm_top_anomaly"
+    - "season_et0_total_mm"
+    - "season_water_balance_mm"
+    - "season_srad_mean_mj"
+    - "season_heat_stress_days"
+    - "season_ndvi_mean"
+    - "season_ndvi_max"
+    - "season_ndvi_cropland_mean"
+    - "season_evi_mean"
+    - "season_vci_mean"
+    - "season_lst_day_mean_c"
+    - "season_lst_day_cropland_c"
+  categorical_features:
+    - "crop_std"
+    - "district_std"
+    - "season_std"
+
+architecture:
+  name: "MultimodalSpatialCNN"
+  framework: "pytorch"
+  spatial_encoder: "Conv2d_BatchNorm_ReLU_MaxPool_AdaptiveAvgPool"
+  base_channels: 24
+  cnn_out_dim: 96
+  context_hidden_dim: 96
+  fusion_hidden_dim: 96
+  dropout: 0.25
+  embedding_dim_crop: 16
+  embedding_dim_district: 12
+  embedding_dim_season: 4
+
+training:
+  batch_size: 128
+  max_epochs: 40
+  early_stopping_patience: 8
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  lr_scheduler_factor: 0.5
+  lr_scheduler_patience: 4
+  grad_clip_norm: 1.0
+  loss_function: "huber"
+  huber_delta: 1.0
+  num_workers: 0
+
+hyperparameter_search:
+  enabled: true
+  configs:
+    - name: "compact_cnn"
+      base_channels: 16
+      cnn_out_dim: 64
+      dropout: 0.20
+      learning_rate: 0.0012
+    - name: "balanced_spatial_cnn"
+      base_channels: 24
+      cnn_out_dim: 96
+      dropout: 0.25
+      learning_rate: 0.0010
+    - name: "regularized_spatial_cnn"
+      base_channels: 32
+      cnn_out_dim: 128
+      dropout: 0.35
+      learning_rate: 0.0007

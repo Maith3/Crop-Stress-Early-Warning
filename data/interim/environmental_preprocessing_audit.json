@@ -1,0 +1,19 @@
+{
+  "panel_rows": 16560,
+  "n_districts": 30,
+  "years_range": [
+    2000,
+    2022
+  ],
+  "climatology_baseline_years": "2000-2016 (training period only, leak-free)",
+  "missing_rates_pct": {
+    "chirps_rain_mm": 0.0,
+    "era5_temp_mean_c": 0.0,
+    "era5_sm_top_m3m3": 0.0,
+    "ndvi_mean": 0.21,
+    "evi_mean": 0.21,
+    "lst_day_c": 0.19
+  },
+  "mean_mod13_valid_frac": 0.5083,
+  "mean_mod11_valid_frac": 0.7451
+}

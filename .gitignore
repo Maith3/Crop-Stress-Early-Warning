@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Large raw/interim raster and netcdf downloads
+data/raw/chirps/*.nc
+data/raw/modis_mod13q1/*.npz
+data/raw/modis_mod11a2/*.npz
+data/raw/worldcover/*.tif
+data/interim/*.parquet
+data/interim/*.nc
+models/*.pt
+*.log
+.DS_Store
+Thumbs.db

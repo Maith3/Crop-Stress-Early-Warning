@@ -1,0 +1,15 @@
+{
+  "raw_karnataka_rows": 39788,
+  "dropped_total_season_rows": 6610,
+  "dropped_missing_production_rows": 171,
+  "dropped_nonpositive_area_rows": 0,
+  "dropped_nonpositive_yield_rows": 278,
+  "dropped_duplicate_keys": 0,
+  "max_abs_diff_yield_vs_prod_over_area": 0.0005000000000023874,
+  "cleaned_all_crops_rows": 32900,
+  "modeling_eligible_rows": 27590,
+  "modeling_crops_count": 40,
+  "modeling_districts_count": 30,
+  "boundary_split_flagged_rows_in_modeling": 55,
+  "vijayanagara_2022_rows_excluded_due_to_polygon_mismatch": 59
+}

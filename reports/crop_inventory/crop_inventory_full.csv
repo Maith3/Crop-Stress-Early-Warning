@@ -1,0 +1,62 @@
+standardized_crop_name,original_crop_names,crop_type,raw_rows_total,seasonal_rows_1997_2022,multimodal_rows_2000_2022,years_covered_all,years_covered_multimodal,min_year,max_year,districts_all,districts_multimodal,seasons,area_positive_pct,production_missing_pct,yield_missing_pct,qualifies_for_descriptive_eda,qualifies_for_dl_modeling,exclusion_reason
+Maize,Maize,Cereals,2654,1990,1809,26,23,1997-1998,2022-2023,31,31,Kharif; Rabi; Summer,100.0,0.0,0.0,True,True,Qualified
+Rice,Rice,Cereals,2438,1754,1572,26,23,1997-1998,2022-2023,31,31,Kharif; Rabi; Summer,100.0,0.0,0.0,True,True,Qualified
+Sunflower,Sunflower,Oilseeds,2170,1623,1485,25,23,1998-1999,2022-2023,30,30,Kharif; Rabi; Summer,100.0,0.13,0.13,True,True,Qualified
+Onion,Onion,Vegetable,1826,1418,1333,25,23,1998-1999,2022-2023,30,29,Kharif; Rabi; Summer; Whole Year,100.0,0.0,0.0,True,True,Qualified
+Jowar,Jowar,Cereals,1955,1426,1274,26,23,1997-1998,2022-2023,31,31,Kharif; Rabi; Summer,100.0,0.0,0.0,True,True,Qualified
+Groundnut,Groundnut,Oilseeds,1977,1362,1229,26,23,1997-1998,2022-2023,31,31,Kharif; Rabi; Summer,100.0,0.0,0.0,True,True,Qualified
+Horse-Gram,Horse-Gram,Pulses,1976,1352,1218,26,23,1997-1998,2022-2023,31,31,Kharif; Rabi; Summer,100.0,0.08,0.08,True,True,Qualified
+Ragi,Ragi,Cereals,1777,1338,1217,26,23,1997-1998,2022-2023,30,30,Kharif; Rabi; Summer,100.0,0.0,0.0,True,True,Qualified
+Dry Chillies,Dry Chillies,Spices,1634,1287,1198,26,23,1997-1998,2022-2023,31,31,Kharif; Rabi; Summer; Whole Year,100.0,0.0,0.0,True,True,Qualified
+Moong (Green Gram),Moong(Green Gram),Pulses,1422,1062,978,25,23,1998-1999,2022-2023,31,31,Kharif; Rabi; Summer,100.0,1.94,1.94,True,True,Qualified
+Cowpea (Lobia),Cowpea(Lobia),Pulses,1240,911,911,13,13,2010-2011,2022-2023,31,31,Kharif; Rabi; Summer,100.0,2.09,2.09,True,True,Qualified
+Urad,Urad,Pulses,1221,933,898,24,23,1999-2000,2022-2023,31,31,Kharif; Rabi; Summer,100.0,1.34,1.34,True,True,Qualified
+Potato,Potato,Vegetable,1125,864,828,25,23,1998-1999,2022-2023,31,31,Kharif; Rabi; Summer; Whole Year,100.0,0.0,0.0,True,True,Qualified
+Cotton (Lint),Cotton(Lint),Fiber Crops,966,778,734,25,23,1998-1999,2022-2023,30,30,Kharif; Rabi; Summer; Whole Year,100.0,0.0,0.0,True,True,Qualified
+Bajra,Bajra,Cereals,822,680,633,26,23,1997-1998,2022-2023,31,31,Kharif; Rabi; Summer,100.0,0.16,0.16,True,True,Qualified
+Gram,Gram,Pulses,716,672,626,25,23,1998-1999,2022-2023,31,31,Kharif; Rabi,100.0,0.0,0.0,True,True,Qualified
+Sesamum,Sesamum,Oilseeds,659,659,609,25,23,1998-1999,2022-2023,31,31,Kharif,100.0,0.33,0.33,True,True,Qualified
+Arhar/Tur,Arhar/Tur,Pulses,670,670,605,26,23,1997-1998,2022-2023,31,31,Kharif,100.0,0.0,0.0,True,True,Qualified
+Sugarcane,Sugarcane,Sugar,623,623,579,24,22,1997-1998,2022-2023,31,31,Whole Year,100.0,0.0,0.0,True,True,Qualified
+Niger Seed,Niger Seed,Oilseeds,590,590,544,25,23,1998-1999,2022-2023,28,28,Kharif,100.0,2.39,2.39,True,True,Qualified
+Castor Seed,Castor Seed,Oilseeds,559,559,515,25,23,1998-1999,2022-2023,29,29,Kharif,100.0,0.0,0.0,True,True,Qualified
+Turmeric,Turmeric,Spices,562,562,505,26,23,1997-1998,2022-2023,31,31,Whole Year,100.0,0.0,0.2,True,True,Qualified
+Arecanut,Arecanut,Spices,522,522,488,24,22,1997-1998,2022-2023,29,29,Whole Year,100.0,0.0,0.0,True,True,Qualified
+Ginger,Ginger,Spices,531,531,483,26,23,1997-1998,2022-2023,31,31,Kharif; Whole Year,100.0,0.0,0.0,True,True,Qualified
+Small Millets,Small Millets,Cereals,506,506,483,23,22,1999-2000,2022-2023,31,31,Kharif,100.0,0.21,0.41,True,True,Qualified
+Coriander,Coriander,Spices,511,511,455,26,23,1997-1998,2022-2023,30,30,Whole Year,100.0,2.2,2.2,True,True,Qualified
+Rapeseed & Mustard,Rapeseed &Mustard,Oilseeds,424,424,391,25,23,1998-1999,2022-2023,29,29,Kharif; Rabi,100.0,6.39,6.39,True,True,Qualified
+Wheat,Wheat,Cereals,435,435,388,26,23,1997-1998,2022-2023,30,30,Rabi,100.0,0.0,0.0,True,True,Qualified
+Safflower,Safflower,Oilseeds,414,414,385,25,23,1998-1999,2022-2023,29,29,Rabi,100.0,0.26,0.26,True,True,Qualified
+Garlic,Garlic,Spices,429,429,383,25,22,1997-1998,2022-2023,29,29,Whole Year,100.0,0.0,0.0,True,True,Qualified
+Sweet Potato,Sweet Potato,Vegetable,385,385,371,23,22,1999-2000,2022-2023,30,30,Whole Year,100.0,0.0,0.0,True,True,Qualified
+Black Pepper,Black Pepper,Spices,392,392,362,26,23,1997-1998,2022-2023,31,31,Kharif; Whole Year,100.0,0.0,0.0,True,True,Qualified
+Cashewnut,Cashewnut,Fruits,351,351,351,15,15,2008-2009,2022-2023,31,31,Whole Year,100.0,0.0,0.0,True,True,Qualified
+Tobacco,Tobacco,Drugs And Narcotics,354,354,339,22,21,1999-2000,2022-2023,31,31,Whole Year,100.0,0.0,0.0,True,True,Qualified
+Linseed,Linseed,Oilseeds,361,361,333,25,23,1998-1999,2022-2023,27,27,Rabi,100.0,3.9,4.8,True,True,Qualified
+Soyabean,Soyabean,Oilseeds,350,350,316,25,23,1998-1999,2022-2023,28,28,Kharif,100.0,0.0,0.0,True,True,Qualified
+Banana,Banana,Fruits,333,333,307,12,11,1999-2000,2011-2012,29,29,Whole Year,100.0,0.0,0.0,True,True,Qualified
+Tapioca,Tapioca,Vegetable,261,261,255,23,22,1999-2000,2022-2023,30,30,Whole Year,100.0,0.0,0.0,True,True,Qualified
+Cardamom,Cardamom,Spices,238,238,217,25,22,1997-1998,2022-2023,24,24,Whole Year,100.0,9.22,9.22,True,True,Qualified
+Sunnhemp,Sannhamp,Fiber Crops,204,204,198,24,23,1999-2000,2022-2023,29,29,Kharif; Whole Year,100.0,7.07,8.59,True,True,Qualified
+Coconut,Coconut,Oilseeds,718,718,664,25,23,1998-1999,2022-2023,31,31,Whole Year,100.0,0.0,0.0,True,False,Inconsistent yield unit regime across years (max/min annual median ratio=1391.5x)
+Other Kharif Pulses,Other Kharif Pulses,Pulses,628,628,602,24,23,1999-2000,2022-2023,31,31,Kharif,100.0,0.17,0.17,True,False,Aggregate/residual crop category ('Other ...')
+Other Rabi Pulses,Other Rabi Pulses,Pulses,566,566,542,24,23,1999-2000,2022-2023,31,31,Rabi,100.0,1.11,1.29,True,False,Aggregate/residual crop category ('Other ...')
+Peas & Beans (Pulses),Peas & Beans (Pulses),Pulses,275,211,173,5,4,1998-1999,2011-2012,24,24,Kharif; Rabi; Summer; Whole Year,100.0,0.0,0.0,True,False,Insufficient year coverage (4 < 10)
+Mesta,Mesta,Fiber Crops,135,135,128,23,22,1999-2000,2022-2023,21,21,Kharif; Whole Year,100.0,8.59,21.88,True,False,Insufficient multimodal observations (128 < 150); Excessive missing yield (21.9% > 10.0%)
+Other Cereals,Other Cereals,Cereals,162,110,110,2,2,2020-2021,2021-2022,30,30,Kharif; Rabi,100.0,0.0,0.0,True,False,Aggregate/residual crop category ('Other ...'); Insufficient multimodal observations (110 < 150); Insufficient year coverage (2 < 10)
+Arecanut (Processed),Arcanut (Processed),Spices,99,99,99,4,4,2002-2003,2022-2023,28,28,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (99 < 150); Insufficient year coverage (4 < 10)
+Dry Ginger,Dry Ginger,Spices,87,87,87,3,3,2020-2021,2022-2023,31,31,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (87 < 150); Insufficient year coverage (3 < 10)
+Brinjal,Brinjal,Vegetable,54,54,54,2,2,2002-2003,2003-2004,27,27,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (54 < 150); Insufficient year coverage (2 < 10)
+Mango,Mango,Fruits,54,54,54,2,2,2002-2003,2003-2004,27,27,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (54 < 150); Insufficient year coverage (2 < 10)
+Other Fresh Fruits,Other Fresh Fruits,Fruits,54,54,54,2,2,2002-2003,2003-2004,27,27,Whole Year,100.0,0.0,0.0,True,False,Aggregate/residual crop category ('Other ...'); Insufficient multimodal observations (54 < 150); Insufficient year coverage (2 < 10)
+Citrus Fruit,Citrus Fruit,Fruits,52,52,52,2,2,2002-2003,2003-2004,26,26,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (52 < 150); Insufficient year coverage (2 < 10)
+Pome Fruit,Pome Fruit,Fruits,52,52,52,2,2,2002-2003,2003-2004,27,27,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (52 < 150); Insufficient year coverage (2 < 10)
+Tomato,Tomato,Vegetable,50,50,50,2,2,2002-2003,2003-2004,25,25,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (50 < 150); Insufficient year coverage (2 < 10)
+Barley,Barley,Cereals,65,49,49,1,1,2022-2023,2022-2023,25,25,Kharif; Rabi; Summer,100.0,0.0,100.0,True,False,Insufficient multimodal observations (49 < 150); Insufficient year coverage (1 < 10); Excessive missing yield (100.0% > 10.0%)
+Grapes,Grapes,Fruits,30,30,30,2,2,2002-2003,2003-2004,18,18,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (30 < 150); Insufficient year coverage (2 < 10)
+Masoor,Masoor,Pulses,39,30,30,1,1,2022-2023,2022-2023,20,20,Kharif; Rabi; Summer,100.0,0.0,100.0,True,False,Insufficient multimodal observations (30 < 150); Insufficient year coverage (1 < 10); Excessive missing yield (100.0% > 10.0%)
+Papaya,Papaya,Fruits,23,23,23,1,1,2002-2003,2002-2003,23,23,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (23 < 150); Insufficient year coverage (1 < 10)
+Cashewnut Processed,Cashewnut Processed,Fruits,21,21,21,1,1,2002-2003,2002-2003,21,21,Whole Year,100.0,0.0,9.52,True,False,Insufficient multimodal observations (21 < 150); Insufficient year coverage (1 < 10)
+Cashewnut Raw,Cashewnut Raw,Fruits,21,21,21,1,1,2002-2003,2002-2003,21,21,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (21 < 150); Insufficient year coverage (1 < 10)
+Arecanut (Raw),Atcanut (Raw),Spices,20,20,20,1,1,2002-2003,2002-2003,20,20,Whole Year,100.0,0.0,0.0,True,False,Insufficient multimodal observations (20 < 150); Insufficient year coverage (1 < 10)

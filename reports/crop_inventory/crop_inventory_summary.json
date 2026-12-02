@@ -1,0 +1,198 @@
+{
+  "total_raw_crop_names": 61,
+  "total_standardized_crops": 61,
+  "qualified_for_dl_modeling_count": 40,
+  "qualified_crops": [
+    "Maize",
+    "Rice",
+    "Sunflower",
+    "Onion",
+    "Jowar",
+    "Groundnut",
+    "Horse-Gram",
+    "Ragi",
+    "Dry Chillies",
+    "Moong (Green Gram)",
+    "Cowpea (Lobia)",
+    "Urad",
+    "Potato",
+    "Cotton (Lint)",
+    "Bajra",
+    "Gram",
+    "Sesamum",
+    "Arhar/Tur",
+    "Sugarcane",
+    "Niger Seed",
+    "Castor Seed",
+    "Turmeric",
+    "Arecanut",
+    "Ginger",
+    "Small Millets",
+    "Coriander",
+    "Rapeseed & Mustard",
+    "Wheat",
+    "Safflower",
+    "Garlic",
+    "Sweet Potato",
+    "Black Pepper",
+    "Cashewnut",
+    "Tobacco",
+    "Linseed",
+    "Soyabean",
+    "Banana",
+    "Tapioca",
+    "Cardamom",
+    "Sunnhemp"
+  ],
+  "excluded_count": 21,
+  "excluded_crops": [
+    {
+      "standardized_crop_name": "Coconut",
+      "multimodal_rows_2000_2022": 664,
+      "years_covered_multimodal": 23,
+      "exclusion_reason": "Inconsistent yield unit regime across years (max/min annual median ratio=1391.5x)"
+    },
+    {
+      "standardized_crop_name": "Other Kharif Pulses",
+      "multimodal_rows_2000_2022": 602,
+      "years_covered_multimodal": 23,
+      "exclusion_reason": "Aggregate/residual crop category ('Other ...')"
+    },
+    {
+      "standardized_crop_name": "Other Rabi Pulses",
+      "multimodal_rows_2000_2022": 542,
+      "years_covered_multimodal": 23,
+      "exclusion_reason": "Aggregate/residual crop category ('Other ...')"
+    },
+    {
+      "standardized_crop_name": "Peas & Beans (Pulses)",
+      "multimodal_rows_2000_2022": 173,
+      "years_covered_multimodal": 4,
+      "exclusion_reason": "Insufficient year coverage (4 < 10)"
+    },
+    {
+      "standardized_crop_name": "Mesta",
+      "multimodal_rows_2000_2022": 128,
+      "years_covered_multimodal": 22,
+      "exclusion_reason": "Insufficient multimodal observations (128 < 150); Excessive missing yield (21.9% > 10.0%)"
+    },
+    {
+      "standardized_crop_name": "Other Cereals",
+      "multimodal_rows_2000_2022": 110,
+      "years_covered_multimodal": 2,
+      "exclusion_reason": "Aggregate/residual crop category ('Other ...'); Insufficient multimodal observations (110 < 150); Insufficient year coverage (2 < 10)"
+    },
+    {
+      "standardized_crop_name": "Arecanut (Processed)",
+      "multimodal_rows_2000_2022": 99,
+      "years_covered_multimodal": 4,
+      "exclusion_reason": "Insufficient multimodal observations (99 < 150); Insufficient year coverage (4 < 10)"
+    },
+    {
+      "standardized_crop_name": "Dry Ginger",
+      "multimodal_rows_2000_2022": 87,
+      "years_covered_multimodal": 3,
+      "exclusion_reason": "Insufficient multimodal observations (87 < 150); Insufficient year coverage (3 < 10)"
+    },
+    {
+      "standardized_crop_name": "Brinjal",
+      "multimodal_rows_2000_2022": 54,
+      "years_covered_multimodal": 2,
+      "exclusion_reason": "Insufficient multimodal observations (54 < 150); Insufficient year coverage (2 < 10)"
+    },
+    {
+      "standardized_crop_name": "Mango",
+      "multimodal_rows_2000_2022": 54,
+      "years_covered_multimodal": 2,
+      "exclusion_reason": "Insufficient multimodal observations (54 < 150); Insufficient year coverage (2 < 10)"
+    },
+    {
+      "standardized_crop_name": "Other Fresh Fruits",
+      "multimodal_rows_2000_2022": 54,
+      "years_covered_multimodal": 2,
+      "exclusion_reason": "Aggregate/residual crop category ('Other ...'); Insufficient multimodal observations (54 < 150); Insufficient year coverage (2 < 10)"
+    },
+    {
+      "standardized_crop_name": "Citrus Fruit",
+      "multimodal_rows_2000_2022": 52,
+      "years_covered_multimodal": 2,
+      "exclusion_reason": "Insufficient multimodal observations (52 < 150); Insufficient year coverage (2 < 10)"
+    },
+    {
+      "standardized_crop_name": "Pome Fruit",
+      "multimodal_rows_2000_2022": 52,
+      "years_covered_multimodal": 2,
+      "exclusion_reason": "Insufficient multimodal observations (52 < 150); Insufficient year coverage (2 < 10)"
+    },
+    {
+      "standardized_crop_name": "Tomato",
+      "multimodal_rows_2000_2022": 50,
+      "years_covered_multimodal": 2,
+      "exclusion_reason": "Insufficient multimodal observations (50 < 150); Insufficient year coverage (2 < 10)"
+    },
+    {
+      "standardized_crop_name": "Barley",
+      "multimodal_rows_2000_2022": 49,
+      "years_covered_multimodal": 1,
+      "exclusion_reason": "Insufficient multimodal observations (49 < 150); Insufficient year coverage (1 < 10); Excessive missing yield (100.0% > 10.0%)"
+    },
+    {
+      "standardized_crop_name": "Grapes",
+      "multimodal_rows_2000_2022": 30,
+      "years_covered_multimodal": 2,
+      "exclusion_reason": "Insufficient multimodal observations (30 < 150); Insufficient year coverage (2 < 10)"
+    },
+    {
+      "standardized_crop_name": "Masoor",
+      "multimodal_rows_2000_2022": 30,
+      "years_covered_multimodal": 1,
+      "exclusion_reason": "Insufficient multimodal observations (30 < 150); Insufficient year coverage (1 < 10); Excessive missing yield (100.0% > 10.0%)"
+    },
+    {
+      "standardized_crop_name": "Papaya",
+      "multimodal_rows_2000_2022": 23,
+      "years_covered_multimodal": 1,
+      "exclusion_reason": "Insufficient multimodal observations (23 < 150); Insufficient year coverage (1 < 10)"
+    },
+    {
+      "standardized_crop_name": "Cashewnut Processed",
+      "multimodal_rows_2000_2022": 21,
+      "years_covered_multimodal": 1,
+      "exclusion_reason": "Insufficient multimodal observations (21 < 150); Insufficient year coverage (1 < 10)"
+    },
+    {
+      "standardized_crop_name": "Cashewnut Raw",
+      "multimodal_rows_2000_2022": 21,
+      "years_covered_multimodal": 1,
+      "exclusion_reason": "Insufficient multimodal observations (21 < 150); Insufficient year coverage (1 < 10)"
+    },
+    {
+      "standardized_crop_name": "Arecanut (Raw)",
+      "multimodal_rows_2000_2022": 20,
+      "years_covered_multimodal": 1,
+      "exclusion_reason": "Insufficient multimodal observations (20 < 150); Insufficient year coverage (1 < 10)"
+    }
+  ],
+  "selection_criteria": {
+    "exclude_seasons": [
+      "Total"
+    ],
+    "exclude_aggregate_patterns": [
+      "^Other "
+    ],
+    "min_usable_observations": 150,
+    "min_years_covered": 10,
+    "min_districts_covered": 10,
+    "max_missing_yield_pct": 10.0,
+    "min_positive_area_pct": 95.0,
+    "max_annual_median_yield_ratio": 100.0,
+    "supported_seasons": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ]
+  },
+  "multimodal_year_window": "2000-2022 (start years)",
+  "note_on_total_season": "Excluded 'Total' summary rows to avoid double-counting Kharif/Rabi/Summer records."
+}

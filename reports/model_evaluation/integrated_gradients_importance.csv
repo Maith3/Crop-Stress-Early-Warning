@@ -1,0 +1,36 @@
+modality,feature,mean_abs_ig
+Weather/Soil/Summary Context,season_vci_mean,0.1032426506280899
+Weather/Soil/Summary Context,season_srad_mean_mj,0.08286379277706146
+Weather/Soil/Summary Context,district_lat,0.06912499666213989
+Weather/Soil/Summary Context,season_dewpoint_mean_c,0.06590814888477325
+Weather/Soil/Summary Context,season_ndvi_cropland_mean,0.061042897403240204
+Weather/Soil/Summary Context,season_sm_top_anomaly,0.05687231570482254
+Weather/Soil/Summary Context,season_temp_max_c,0.052404195070266724
+Weather/Soil/Summary Context,season_rain_anomaly_pct,0.0510079488158226
+Weather/Soil/Summary Context,season_temp_mean_c,0.04809010773897171
+Weather/Soil/Summary Context,district_lon,0.04426960647106171
+Weather/Soil/Summary Context,worldcover_cropland_frac,0.04077808931469917
+Weather/Soil/Summary Context,season_evi_mean,0.039932701736688614
+Weather/Soil/Summary Context,season_vpd_max_kpa,0.036663323640823364
+Weather/Soil/Summary Context,season_dry_days_count,0.03300085663795471
+Weather/Soil/Summary Context,season_et0_total_mm,0.032951850444078445
+Weather/Soil/Summary Context,season_heat_stress_days,0.03232694789767265
+Weather/Soil/Summary Context,season_water_balance_mm,0.031087931245565414
+Weather/Soil/Summary Context,season_temp_min_c,0.028849564492702484
+Weather/Soil/Summary Context,season_rain_cv,0.02693799138069153
+Weather/Soil/Summary Context,season_vpd_mean_kpa,0.022549066692590714
+Weather/Soil/Summary Context,season_rainfall_total_mm,0.02202688530087471
+Weather/Soil/Summary Context,season_lst_day_cropland_c,0.02067386545240879
+Weather/Soil/Summary Context,season_lst_day_mean_c,0.020671408623456955
+Weather/Soil/Summary Context,season_ndvi_max,0.020181406289339066
+Weather/Soil/Summary Context,season_sm_top_mean,0.020071571692824364
+Weather/Soil/Summary Context,season_sm_root_mean,0.019451674073934555
+Weather/Soil/Summary Context,season_ndvi_mean,0.01945040374994278
+2D Spatial Patch (Conv2D),patch_ndvi_anomaly,8.088885806500912e-05
+2D Spatial Patch (Conv2D),patch_lst_day_anomaly_c,3.705169729073532e-05
+2D Spatial Patch (Conv2D),patch_evi_mean,3.2685944461263716e-05
+2D Spatial Patch (Conv2D),patch_district_mask,2.7691616196534596e-05
+2D Spatial Patch (Conv2D),patch_lst_day_c,2.7435162337496877e-05
+2D Spatial Patch (Conv2D),patch_worldcover_cropland_frac,2.5557053959346376e-05
+2D Spatial Patch (Conv2D),patch_ndvi_mean,2.3014454200165346e-05
+2D Spatial Patch (Conv2D),patch_lst_night_c,1.703402813291177e-05

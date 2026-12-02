@@ -1,0 +1,21 @@
+{
+  "n_all_crop_apy_rows": 32900,
+  "n_integrated_modeling_rows": 27590,
+  "n_standardized_crops_in_apy": 59,
+  "n_modeling_crops": 40,
+  "n_districts": 30,
+  "years_covered": [
+    2000,
+    2022
+  ],
+  "top_correlations_with_within_crop_yield_z": {
+    "season_vci_mean": 0.2933,
+    "season_ndvi_anomaly": 0.2873,
+    "season_evi_mean": 0.1593,
+    "season_lst_day_mean_c": 0.1565,
+    "season_rain_anomaly_pct": 0.1489,
+    "season_ndvi_mean": 0.1452,
+    "season_sm_top_mean": 0.0913,
+    "season_vpd_mean_kpa": 0.0887
+  }
+}

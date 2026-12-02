@@ -1,0 +1,6 @@
+{
+  "available": false,
+  "reason": "Harvard Dataverse DOI doi:10.7910/DVN/SWPENT enforces interactive Guestbook acceptance (HTTP 400: guestbookID 380) and cannot be downloaded programmatically without browser submission.",
+  "manual_instructions": "Download spam2020V2r2_global_physical_area.geotiff.zip and spam2020V2r2_global_harvested_area.geotiff.zip manually from https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SWPENT into D:\\Final year project\\Crop-Stress-Early-Warning\\data\\raw\\mapspam_2020 and re-run scripts/download_data.py.",
+  "fallback_spatial_cropland_mask": "ESA WorldCover 2021 10m cropland class (40) via Planetary Computer STAC"
+}

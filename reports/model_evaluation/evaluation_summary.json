@@ -1,0 +1,79 @@
+{
+  "architecture": "MultimodalSpatialCNN (PyTorch Conv2d + Context MLP)",
+  "best_experiment": "regularized_spatial_cnn",
+  "n_test_samples": 4549,
+  "test_years": [
+    2020,
+    2021,
+    2022
+  ],
+  "cnn_model_log_yield_metrics": {
+    "mae": 0.19316966350871423,
+    "rmse": 0.3067535884007788,
+    "r2": 0.8860558053438745
+  },
+  "train_crop_season_baseline_log_yield_metrics": {
+    "mae": 0.22358294565715842,
+    "rmse": 0.32593698449563147,
+    "r2": 0.8713587693691132
+  },
+  "cnn_model_within_crop_z_metrics": {
+    "mae": 0.8985080122947693,
+    "rmse": 1.3619449138641357,
+    "r2": -0.10941934370529727
+  },
+  "train_crop_season_baseline_within_crop_z_metrics": {
+    "mae": 1.0603283643722534,
+    "rmse": 1.49906587600708,
+    "r2": -0.3440582652894961
+  },
+  "within_crop_z_correlations": {
+    "pearson_r": 0.1244,
+    "spearman_rho": 0.162,
+    "year_demeaned_pearson_r": 0.1241
+  },
+  "crops_evaluated_n_ge_10": 39,
+  "crops_beating_baseline_mae_count": 32,
+  "crops_positive_z_r2_count": 8,
+  "cnn_model_raw_yield_metrics_t_ha": {
+    "mae": 1.2809692373498636,
+    "rmse": 3.514211991677809,
+    "r2": 0.929728031192076
+  },
+  "train_crop_season_baseline_raw_yield_metrics_t_ha": {
+    "mae": 1.4129964748319623,
+    "rmse": 3.5940051358220693,
+    "r2": 0.9265006335893111
+  },
+  "mean_modality_gates": {
+    "spatial_cnn_branch": 0.1238,
+    "context_mlp_branch": 0.8762
+  },
+  "top_5_integrated_gradients": [
+    {
+      "modality": "Weather/Soil/Summary Context",
+      "feature": "season_vci_mean",
+      "mean_abs_ig": 0.1032426506280899
+    },
+    {
+      "modality": "Weather/Soil/Summary Context",
+      "feature": "season_srad_mean_mj",
+      "mean_abs_ig": 0.08286379277706146
+    },
+    {
+      "modality": "Weather/Soil/Summary Context",
+      "feature": "district_lat",
+      "mean_abs_ig": 0.06912499666213989
+    },
+    {
+      "modality": "Weather/Soil/Summary Context",
+      "feature": "season_dewpoint_mean_c",
+      "mean_abs_ig": 0.06590814888477325
+    },
+    {
+      "modality": "Weather/Soil/Summary Context",
+      "feature": "season_ndvi_cropland_mean",
+      "mean_abs_ig": 0.061042897403240204
+    }
+  ]
+}

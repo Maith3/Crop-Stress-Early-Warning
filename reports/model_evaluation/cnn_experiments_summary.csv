@@ -1,0 +1,6 @@
+experiment,modality_mode,base_channels,cnn_out_dim,dropout,lr,n_parameters,best_epoch,val_loss,val_z_r2,test_z_r2,test_z_rmse,test_log_mae,test_log_rmse,test_log_r2,test_raw_mae_t_ha,test_raw_rmse_t_ha,test_raw_r2
+compact_cnn,full,16,64,0.2,0.0012,96219,4,0.48086,-0.0293,-0.0898,1.3499,0.1919,0.3026,0.8891,1.2732,3.5226,0.9294
+balanced_spatial_cnn,full,24,96,0.25,0.001,183211,15,0.48075,-0.0264,-0.0909,1.3505,0.19,0.3005,0.8907,1.2499,3.4109,0.9338
+regularized_spatial_cnn,full,32,128,0.35,0.0007,300155,19,0.47133,-0.0083,-0.1094,1.3619,0.1932,0.3068,0.8861,1.281,3.5142,0.9297
+regularized_spatial_cnn_spatial_cnn_only,spatial_cnn_only,32,128,0.35,0.0007,300155,6,0.52931,-0.1565,-0.1475,1.3851,0.2024,0.3084,0.8848,1.3147,3.4918,0.9306
+regularized_spatial_cnn_context_only,context_only,32,128,0.35,0.0007,300155,20,0.45612,0.0297,-0.049,1.3243,0.1883,0.3033,0.8886,1.2839,3.6161,0.9256
